@@ -1,0 +1,308 @@
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+h2 {
+    font-size: 100%;
+    text-align: start;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 90%;
+}
+
+p {
+    color: #00000085;
+    font-size: smaller;
+}
+
+main {
+    background-color: #ebebeb;
+}
+
+footer {
+    background-color: #fff;
+}
+
+/**Class Section*/
+
+.old-price {
+    position: relative;
+    top: 20px;
+    color: #000000b9;
+    font-size: x-small;
+    text-decoration: line-through;
+}
+
+/* Title Section*/
+#title {
+    background-color: #fff149;
+}
+
+/* Nav Section*/
+
+.navbar-header {
+    height: 100%;
+}
+
+.btn-nav-search {
+    font-size: small;
+    color: #00000080;
+}
+
+.nav-header-cp {
+    color: rgba(0, 0, 0, 0.521);
+    font-size: small;
+}
+
+/*Carousel Section*/
+
+#carousel {
+    background: linear-gradient(#fff149, #ebebeb87);
+}
+
+.carousel-image {
+    width: 100%;
+}
+
+/* News Section*/
+
+.news-row {
+    width: 94%;
+    margin: 2% 3%;
+}
+
+.news-row-text {
+    font-size: 70%;
+}
+
+/* Button Row Section*/
+
+.button-row-carousel {
+    padding: 0 4%;
+}
+
+.button-row-item {
+    margin: auto;
+    border-radius: 100%;
+    background-color: #fff;
+}
+
+.button-row-text {
+    font-size: 75%;
+    text-align: center;
+}
+
+/* Card Action */
+
+.card-deck {
+    margin: auto;
+}
+
+.card-act-icon {
+    margin: 30% auto 20%;
+}
+
+.cards-act p {
+    color: #000;
+    font-size: 62%;
+    text-align: center;
+}
+
+.card-act-btn {
+    font-size: 59%;
+    text-align: start;
+    font-weight: bold;
+    margin-bottom: 10%;
+}
+
+/* Meli Plus Section*/
+
+.meli-icon-section {
+    background: linear-gradient(0.25turn, #5b238d, #aa1192);
+}
+
+.meli-benefits-text {
+    font-size: small;
+}
+
+/* Day Offer Section */
+
+.day-offer {
+    margin: 2%;
+}
+
+.offer-title {
+    padding: 3% 3% 0;
+}
+
+.offer-main {
+    padding: 4%;
+}
+
+.offer-main-title {
+    position: relative;
+    top: 25px;
+    color: #000;
+    font-size: 70%;
+    font-weight: 500;
+}
+
+.offer-img {
+    width: 100%;
+}
+
+.price {
+    color: #000;
+    font-size: large;
+    font-weight: 500;
+}
+
+.installment {
+    position: relative;
+    bottom: 15px;
+    color: green;
+    font-size: x-small;
+    font-weight: 500;
+}
+
+.free-freight {
+    position: relative;
+    bottom: 15px;
+    color: green;
+    font-size: x-small;
+    font-weight: 500;
+}
+
+/* Offers Section */
+
+.offers {
+    margin: 2%;
+}
+
+.offers-img {
+    width: 90%;
+}
+
+/* Collection Section*/
+
+.collection {
+    margin: 2%;
+    width: 96%;
+}
+
+.collection-card {
+    margin: 1%;
+}
+
+.collection-card-img {
+    width: 96%;
+}
+
+/*Ad Section*/
+
+.ad {
+    width: 94%;
+    height: 50vh;
+    margin: 2% 3%;
+}
+
+.ad-logo {
+    bottom: 15%;
+}
+
+.ad-footer {
+    height: 100%;
+    background-color: #e2c776;
+}
+
+.ad-footer-title {
+    letter-spacing: 3px;
+    font-size: x-small;
+}
+
+.ad-footer-text {
+    bottom: 7%;
+}
+
+/* News Title */
+
+.cards-nab {
+    width: 94%;
+    margin: 2% 3%;
+}
+
+/* Benefits Section */
+.benefit-footer {
+  min-height: 140px; 
+}
+
+.bg-disney-gradient {
+  background-image: linear-gradient(to top, #00A680, #00A680);
+}
+
+.bg-hbo-black {
+  background-color: #000000;
+}
+
+.bg-globoplay-black {
+  background-color: #000000;
+}
+
+.bg-universal-black {
+  background-color: #000000;
+}
+
+.benefits {
+    width: 94%;
+    margin: 2% 3%;
+}
+
+.benefit-card {
+    background-color: #000;
+}
+
+.benefit-card-p {
+    color: #ffffffba; 
+    font-size: 70%;
+}
+
+.benefit-footer {
+    font-size: 70%;
+}
+
+/* Categories Section*/
+
+.categories {
+    width: 94%;
+    margin: 2% 3%;
+}
+
+/* Pay Section */
+
+.indicators {
+    font-size: xx-small;
+}
+
+/* Mercado Livre Section*/
+
+.mercadolivre {
+    background-color: #fff149;
+    height: 12.5vh;
+}
+
+/* SEO Section */
+
+.letter-search {
+    letter-spacing: 12px;
+    line-height: 50px;
+}
+
+/* Info Section */
+
+.info {
+    font-size: smaller;
+    font-weight: 500;
+}
